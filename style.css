@@ -89,3 +89,5 @@ h2{font-weight:800}
 .mini figcaption{font-size:11px;color:var(--muted);padding-top:5px}
 .mini.one{grid-template-columns:1fr}.mini.one img{height:150px}
 @media(max-width:1000px){.care2{grid-template-columns:1fr}}
+
+.m-br{display:none}@media(max-width:680px){.m-br{display:inline}.hero-title{font-size:38px;letter-spacing:-2px}}
